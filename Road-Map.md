@@ -1,1 +1,1 @@
-Hello World!http://imgur.com/a4lFFY6
+![](http://imgur.com/a4lFFY6)Hello World!http://imgur.com/a4lFFY6
