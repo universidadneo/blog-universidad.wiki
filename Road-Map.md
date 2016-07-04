@@ -1,1 +1,1 @@
-Hello World![plato](https://imgur.com/delete/POblptnABtWkYLU)
+Hello World!http://imgur.com/a4lFFY6
